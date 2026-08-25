@@ -75,6 +75,6 @@ pip install -r requirements.txt
 9. Save models in `models/` and results in `outputs/`.
 
 ## Author
-**Name:** [Your Full Name]  
+**Name:** [Sai Harshitha Vallurupalli]  
 **Internship:** Virtual Data Science Explorer Internship  
 **Task:** Week 3 – Python-Based Machine Learning Model Development and Evaluation Plan
